@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>T9 Encoder/Decoder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📱 T9 Encoder/Decoder</h1>
+      <p class="subtitle">Convert text to keypad codes and back</p>
+
+      <div class="mode-selector">
+        <button class="mode-btn active" id="encodeMode">
+          Encode (Text → Codes)
+        </button>
+        <button class="mode-btn" id="decodeMode">Decode (Codes → Text)</button>
+      </div>
+
+      <div class="input-group">
+        <label for="input" id="inputLabel">Enter text to encode:</label>
+        <textarea id="input" placeholder="Type your message here..."></textarea>
+      </div>
+
+      <div class="btn-group">
+        <button class="convert-btn" id="convertBtn">Convert</button>
+        <button class="clear-btn" id="clearBtn">Clear All</button>
+      </div>
+
+      <div class="output-group">
+        <label for="output">Result:</label>
+        <textarea
+          id="output"
+          readonly
+          placeholder="Your result will appear here..."
+        ></textarea>
+      </div>
+
+      <div class="info-box">
+        <h3>ℹ️ How it works</h3>
+        <p>
+          <strong>Encode:</strong> Converts text to T9 keypad codes. Uppercase
+          letters use * (e.g., "CaB" → "222*.2.22*").<br />
+          <strong>Decode:</strong> Converts keypad codes back to text using
+          periods (.) as separators.
+        </p>
+      </div>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
